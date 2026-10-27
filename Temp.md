@@ -10,7 +10,21 @@ SonarQube analyzes source code without executing it and categorizes issues into 
 * Code Smells: Maintainability issues that make code difficult to read, modify, or extend (e.g., duplicated blocks, overly complex functions, unused variables).
 It also measures structural health metrics like unit test coverage percentage, duplicated code density, and overall technical debt (the estimated time required to fix all current issues).
 
-.github\workflows\sonarqube.yml
+**sonar-project.properties**
+
+The sonar-project.properties file is the central configuration file used by the SonarQube Scanner to identify your project and customize how code analysis is executed.
+
+```text
+sonar.projectKey=repository_...-42f8-4dd1-b812-3de1dc3059fa
+```
+
+* Unique Identifier: sonar.projectKey is the single most critical property in SonarQube. It serves as the unique ID for your project across the entire SonarQube server instance.
+* Server Dashboard Mapping: When the scanner finishes analyzing your code, it uploads the metrics (bugs, vulnerabilities, code coverage) to the SonarQube server and binds them to the project matching this exact key.
+* Format: While project keys can be human-readable strings (e.g., my-org_my-service), auto-generated UUID-style keys like repository_...-42f8-4dd1-b812-3de1dc3059fa are standard when project setup is automated via enterprise provisioning, scripts, or continuous integration platforms.
+
+**.github\workflows\sonarqube.yml**
+
+The file .github\workflows\sonarqube.yml defines an automated GitHub Actions workflow designed to run SonarQube code analysis whenever code is changed or submitted for review in your repository.
 
 ```yml
 name: SonarQube Scan
