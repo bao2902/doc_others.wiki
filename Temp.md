@@ -1,7 +1,7 @@
 
 ## Technical Lead
 
-## 1. Resume Bullet Points (Leadership & Impact)
+### 1. Resume Bullet Points (Leadership & Impact)
 
 Use these under your **Technical Lead** role to show how you multiplied the productivity of your team:
 
@@ -13,7 +13,7 @@ Use these under your **Technical Lead** role to show how you multiplied the prod
 
 ---
 
-## 2. Interview Talking Points (How to Describe Your Leadership Style)
+### 2. Interview Talking Points (How to Describe Your Leadership Style)
 
 If an interviewer asks *"Tell me about your experience as a Tech Lead"* or *"How do you lead a technical team?"*, you can structure your answer around three themes:
 
