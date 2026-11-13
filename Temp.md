@@ -1,4 +1,49 @@
 
+## High-Impact Achievements
+
+### 1. Resume Bullet Points (Action + Context + Result)
+
+Use these concise, metric-driven bullets on your CV or LinkedIn profile:
+
+**Current Project (AWS Glue, Spark, Snowflake, AI)**
+
+* **ETL Pipeline Optimization:** Reduced AWS Glue ETL execution time and cloud compute costs by **up to 50%** by implementing asynchronous multi-table processing using Python’s `asyncio`.
+* **Parallel Data Extraction & Loading:** Cut data extraction overhead by **up to 30%** via JDBC partitioning (`partitionColumn`, `numPartitions`, bounds) from SQL Server to Spark, and improved Snowflake staging load speeds by **10%** through executor-level parallelism.
+* **AI-Assisted Engineering & Automation:** Accelerated development velocity and code quality by authoring custom context rules and skills for AI coding agents (Claude, GitHub Copilot), integrating AI tools (Gemini, Rovo, Snowflake CoCo) into daily operations, and implementing automated testing frameworks for Python and Snowflake SQL scripts.
+
+**Previous Projects (Azure SQL, ADF, SSIS)**
+
+* **Critical Production Recovery:** Restored multi-year deleted data for a business-critical Azure SQL Fact table in **days rather than weeks** immediately upon onboarding by reverse-engineering and customizing complex SSIS pipelines and SQL stored procedures.
+* **End-to-End API Integration:** Delivered a tight-deadline bidirectional integration between Azure SQL Data Warehouse and a third-party database using Azure Data Factory (ADF) and REST APIs through rigorous task breakdown and milestone execution.
+* **Rapid Ownership & Continuity:** Prevented project delays following the sudden departure of the sole data engineer without handover by rapidly taking ownership of existing data pipelines and maintaining uninterrupted delivery.
+
+---
+
+### 2. Behavioral Interview Answers (STAR Method)
+
+If an interviewer asks *"Tell me about a time you solved a difficult problem"* or *"What is your biggest achievement?"*, use the **Situation, Task, Action, Result** structure.
+
+#### Option A: The Production Crisis (Best for "Handling Pressure" or "Problem Solving")
+
+* **Situation:** Immediately after joining a new project, a production incident wiped out several years of recent data from a massive, mission-critical Fact table in our Azure SQL Data Warehouse.
+* **Task:** Because an executive-level report depended on this table, I needed to regenerate the historical data as fast as possible—standard execution of the existing pipelines would have taken several weeks.
+* **Action:** Despite being brand new to the codebase, I quickly mapped out the dependencies across complex SSIS ETL packages and Azure SQL stored procedures, customizing the logic to bypass bottlenecks and target only the missing data windows.
+* **Result:** I successfully restored the entire Fact table in just a few days instead of weeks, saving the reporting schedule and earning immediate trust from the client.
+
+#### Option B: Cloud Cost & Performance Optimization (Best for "Technical Impact")
+
+* **Situation:** Our AWS Glue ETL pipelines were experiencing long runtimes and high compute costs when moving large volumes of data from SQL Server into Snowflake.
+* **Task:** I set out to optimize the extraction and loading bottlenecks without compromising data integrity.
+* **Action:** I implemented three key improvements: JDBC partitioning on the SQL Server reads so Spark executors could pull data in parallel, parallel partition loading into Snowflake staging, and Python `asyncio` to orchestrate multiple table pipelines concurrently.
+* **Result:** Together, these optimizations reduced ETL runtimes and AWS costs by up to 30% on extractions, 10% on loads, and up to 50% on multi-table orchestration.
+
+---
+
+### Quick Tips for Presenting Yourself
+
+* **Drop the disclaimer:** Never start by saying *"I don't have a big achievement, only small ones."* Saving a company 50% on ETL compute time or rescuing a deleted production table *is* a big achievement.
+* **Reframe overtime as execution:** Instead of emphasizing that you "had to work overtime for a month," frame it around **accurate estimation, prioritization, and commitment to hitting a hard deadline** (as shown in the ADF/REST API bullet above).
+
 ## Neo4j
 
 **Neo4j** is an open-source graph database management system designed to store, manage, and query highly connected data.
