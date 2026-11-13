@@ -1,4 +1,33 @@
 
+## Technical Lead
+
+## 1. Resume Bullet Points (Leadership & Impact)
+
+Use these under your **Technical Lead** role to show how you multiplied the productivity of your team:
+
+* **Architecture & Foundation:** Partnered directly with clients during project discovery to design the end-to-end data architecture, building the foundational ETL pipeline and data warehouse framework to accelerate downstream development for the engineering team.
+* **Requirements & Sprint Execution:** Translated complex business requirements into clear technical specifications and actionable acceptance criteria, enabling smooth ticket handoffs and predictable sprint delivery.
+* **Engineering Standards & Governance:** Established team-wide coding standards and maintained a living repository of data engineering best practices, ensuring codebase consistency and maintainability across multiple contributors.
+* **Mentorship & Knowledge Sharing:** Spearheaded regular technical sharing sessions to upskill engineers on emerging data technologies and foster a collaborative, peer-led learning culture.
+* **Technical Hiring:** Led technical interviews and candidate evaluations to scale the data engineering team with high-caliber talent aligned with project needs.
+
+---
+
+## 2. Interview Talking Points (How to Describe Your Leadership Style)
+
+If an interviewer asks *"Tell me about your experience as a Tech Lead"* or *"How do you lead a technical team?"*, you can structure your answer around three themes:
+
+1. **Paving the Way (0-to-1 Execution):**
+> *"At the start of a project, I work directly with the client to align on the technical architecture. Rather than just handing out tasks, I build the first end-to-end ETL flow and core data warehouse structure myself. That gives the team a working blueprint and proven patterns they can immediately replicate for subsequent data flows."*
+
+
+2. **Unblocking & Standardizing:**
+> *"I bridge the gap between business stakeholders and engineers by turning high-level requirements into detailed technical designs with clear acceptance criteria. To keep the codebase clean as we scale, I define our coding standards early and maintain a shared best-practices guide that the whole team contributes to."*
+
+
+3. **Growing the Team:**
+> *"I believe a Tech Lead’s job is to level up everyone around them. I organize regular tech-sharing sessions to keep us sharp on new tools, and I actively participate in technical interviewing whenever we need to scale the squad."*
+
 ## High-Impact Achievements
 
 ### 1. Resume Bullet Points (Action + Context + Result)
